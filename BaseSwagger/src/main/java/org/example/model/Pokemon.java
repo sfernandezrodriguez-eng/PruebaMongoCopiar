@@ -13,6 +13,7 @@ public class Pokemon {
     private List<String> tipo;
     private int nivel;
     private List<String> habilidades;
+    private String idAdestrador;
 
     public Pokemon() {
     }
@@ -62,5 +63,13 @@ public class Pokemon {
 
     public void setHabilidades(List<String> habilidades) {
         this.habilidades = habilidades;
+    }
+
+    public String getIdAdestrador() {
+        return idAdestrador;
+    }
+
+    public void setIdAdestrador(String idAdestrador) {
+        this.idAdestrador = idAdestrador;
     }
 }
